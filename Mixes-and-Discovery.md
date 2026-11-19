@@ -1,6 +1,13 @@
 Open **Mix Builders** on Home or start radio from a library item’s menu. The choice of seed determines where Naviamp starts.
 
-<img src="https://raw.githubusercontent.com/goosepod/naviamp/v2.11.3/readme-assets/screenshots/mix-builders.png" alt="Mix Builders with Artist Mix, Album Mix, Genre Mix, Sonic Path, and Sonic Mix" width="340">
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/mix-builders-wide.jpg" alt="Wide Mix Builders collection with Artist Mix, Album Mix, and Genre Mix" width="850">
+
+<details>
+<summary>Narrow Mix Builders view</summary>
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/mix-builders-narrow.jpg" alt="Narrow Mix Builders collection showing the same three starting points" width="410">
+
+</details>
 
 | Builder or action | When to use it |
 | --- | --- |

@@ -1,6 +1,13 @@
 Download music before a flight or a trip with unreliable service. **Downloads** shows the music saved on the current device and the progress of pending work. Prefetched audio is managed separately in **Audio Cache**.
 
-<img src="https://raw.githubusercontent.com/goosepod/naviamp/v2.11.3/readme-assets/screenshots/offline-downloads.png" alt="Downloads dashboard showing saved music, storage, and offline controls" width="340">
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/downloads-wide.jpg" alt="Wide Downloads window showing six saved files, storage usage, and the Sunday Morning playlist download" width="850">
+
+<details>
+<summary>Narrow Downloads view</summary>
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/downloads-narrow.jpg" alt="Narrow Downloads window showing a completed six-track download and the saved tracks" width="410">
+
+</details>
 
 ## Save music for a trip
 
@@ -10,6 +17,19 @@ Download music before a flight or a trip with unreliable service. **Downloads** 
 4. Use the Downloads menu to remove copies from the device when you need space. The source music remains on the server.
 
 If a playlist has changed on the server, verify the specific tracks you plan to take. Availability depends on what has finished downloading to this device.
+
+## Open the offline dashboard
+
+On **Downloads**, expand **Offline dashboard** to check saved tracks, storage usage, and pending actions. The demo playlist **Sunday Morning** has six saved tracks.
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/offline-dashboard-wide.jpg" alt="Wide Downloads screen with the offline dashboard expanded, showing six downloaded tracks, playback cache, and pending actions" width="850">
+
+<details>
+<summary>Narrow offline dashboard</summary>
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/offline-dashboard-narrow.jpg" alt="Narrow offline dashboard showing offline readiness and storage usage above the saved track list" width="410">
+
+</details>
 
 ## Keep a collection downloaded
 

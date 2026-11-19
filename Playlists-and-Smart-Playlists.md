@@ -1,6 +1,13 @@
 Open **Playlists** to find saved track lists from the active server. A regular playlist keeps the tracks you add and the order you set. A smart playlist re-evaluates its rules as the server’s library changes.
 
-<img src="https://raw.githubusercontent.com/goosepod/naviamp/v2.11.3/readme-assets/screenshots/playlists.png" alt="Compact playlist library with playlist covers and names" width="340">
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/playlists-wide.jpg" alt="Wide Playlists screen with Downtempo Picks, Night Drive, and Sunday Morning" width="850">
+
+<details>
+<summary>Narrow Playlists view</summary>
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/playlists-narrow.jpg" alt="Narrow Playlists screen with the same playlists, play controls, and item menus" width="410">
+
+</details>
 
 ## Make and edit a regular playlist
 

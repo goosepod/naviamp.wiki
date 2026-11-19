@@ -1,6 +1,6 @@
-Open the current track from the playback bar or mini-player. On a wide layout the queue can sit alongside the player. On a compact layout, use the queue button.
+Open the current track from the playback bar or mini-player. In a wide window, use **Queue** to open the queue beside the player. In a narrow window, open the player and scroll below the controls to see the queue.
 
-<img src="https://raw.githubusercontent.com/goosepod/naviamp/v2.11.3/readme-assets/screenshots/desktop-now-playing-queue.png" alt="Desktop Now Playing with artwork, waveform, playback controls, and a queue alongside" width="780">
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/now-playing-queue-wide.jpg" alt="Wide Now Playing window with album artwork, transport controls, and the Up Next queue beside the player" width="850">
 
 ## Player controls
 
@@ -15,7 +15,7 @@ Open the current track from the playback bar or mini-player. On a wide layout th
 | **Track information** | Inspect available format, sample rate, bitrate, and other metadata. For a live station, use **Stream Details**. |
 | **Album and artist names** | Open the corresponding library page or choose from the supplied artist credits. |
 
-<img src="https://raw.githubusercontent.com/goosepod/naviamp/v2.11.3/readme-assets/screenshots/compact-now-playing.png" alt="Compact Now Playing with album art, waveform, and transport buttons" width="340">
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/now-playing-narrow.jpg" alt="Narrow Now Playing window with album artwork, progress, rating, and transport controls" width="410">
 
 ## Visualizer and playback destinations
 
@@ -31,6 +31,6 @@ Choose **Play Next** to insert a track after the current one. Use **Add to Queue
 
 To keep a queue you’ve assembled, use its save-to-playlist action and name it. You can reopen it from [Playlists](Playlists-and-Smart-Playlists).
 
-<img src="https://raw.githubusercontent.com/goosepod/naviamp/v2.11.3/readme-assets/screenshots/mobile-queue.png" alt="Compact queue with past and upcoming tracks and per-track actions" width="340">
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/queue-narrow.jpg" alt="Narrow Now Playing scrolled down to show Back To, Up Next, and Related, with four tracks under Up Next" width="410">
 
 See [Experience settings](Settings-Experience#player) for queue and display behavior and [Playback settings](Settings-Playback) for audio processing.

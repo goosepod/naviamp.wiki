@@ -1,6 +1,13 @@
 **Internet Radio** plays live network broadcasts. Open the station list from the app’s Internet Radio entry, or use **Recent Internet Radio** on Home to return to a station you played.
 
-<img src="https://raw.githubusercontent.com/goosepod/naviamp/v2.11.3/readme-assets/screenshots/internet-radio.png" alt="Internet Radio showing saved live stations and their artwork" width="340">
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/internet-radio-wide.jpg" alt="Wide Internet Radio screen with three demo stations and the add-station action" width="850">
+
+<details>
+<summary>Narrow Internet Radio view</summary>
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/internet-radio-narrow.jpg" alt="Narrow Internet Radio list with the same three demo stations" width="410">
+
+</details>
 
 ## Add or edit a station
 
