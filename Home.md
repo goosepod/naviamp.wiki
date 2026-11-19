@@ -1,0 +1,1 @@
+Connect Naviamp to Navidrome to browse albums, build a queue, and take music offline. Visit the [Naviamp download and installation instructions](https://github.com/goosepod/naviamp#get-naviamp) to get started.
