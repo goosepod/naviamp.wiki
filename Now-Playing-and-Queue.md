@@ -2,6 +2,8 @@ Open the current track from the playback bar or mini-player. In a wide window, u
 
 <img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/now-playing-queue-wide.jpg" alt="Wide Now Playing window with album artwork, transport controls, and the Up Next queue beside the player" width="850">
 
+On Android TV, see [Now Playing and the queue on Android TV](Android-TV-and-Controllers#now-playing-and-the-queue-on-android-tv) for the remote steps and screenshots.
+
 ## Player controls
 
 | Control | What it does |

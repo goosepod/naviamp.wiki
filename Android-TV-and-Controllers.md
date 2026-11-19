@@ -4,7 +4,7 @@ Use the remote’s **Up**, **Down**, **Left**, and **Right** buttons to move foc
 
 1. On **Home**, press **Down** to enter the music rows. Use **Left** and **Right** to move within a row and **Up** or **Down** to move between rows.
 2. To browse by type, return to the navigation bar and choose **Library**. Choose a category such as **Artists**, **Albums**, or **Songs**, then press **Down** to enter the results. Select an album to see its tracks and start playback.
-3. Once music is playing, open **Now Playing** from the navigation bar. Press a direction if the controls have faded, then move to the transport control or queue you want.
+3. Once music is playing, use the navigation bar to [open Now Playing and the queue](#now-playing-and-the-queue-on-android-tv).
 4. Open the gear icon for **Settings**. **Sources** manages accounts, and **Home** lets you hide or reorder TV rows.
 
 On Home, the blue ring around **June Meridian** shows which artist is in focus after pressing **Down**, then **Right**.
@@ -14,6 +14,24 @@ On Home, the blue ring around **June Meridian** shows which artist is in focus a
 In **Library → Artists**, the focus ring is on **Hollow Atlas**. Press **Select** here to open that artist.
 
 ![Android TV Library Artists view with the Hollow Atlas portrait outlined in blue](https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/tv-library-focus.jpg)
+
+## Now Playing and the queue on Android TV
+
+### Open Now Playing
+
+Start an album or playlist to give the queue some upcoming tracks. From a browsing screen, press **Up** until focus reaches the top navigation bar. Move **Left** or **Right** to **Now Playing**, then press **Select** to open the player. If playback already opened the player, go straight to **Queue**.
+
+![Android TV navigation with Now Playing highlighted and a preview of the current track below](https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/tv-now-playing-navigation.jpg)
+
+### Open and use the queue
+
+If the player controls have faded, press a direction to bring them back. From **Play/Pause**, press **Right** until **Queue** is highlighted, then press **Select**. Look for the list with a right-pointing arrow between **Lyrics** and the heart.
+
+![Android TV Now Playing with the Queue button highlighted in the bottom row](https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/tv-now-playing-queue-button.jpg)
+
+The queue opens beside the player. Use **Up** or **Down** to highlight a track and press **Select** to play it. On an upcoming track, **Right** opens its actions. To reorder it, press **Left**, move it with **Up** or **Down**, then press **Select** or **Right** to place it. Press **Back** to cancel a move or close the queue. From the player, press **Back** again to return to the navigation bar.
+
+![Android TV Now Playing with the queue open and an upcoming track highlighted](https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/tv-now-playing-queue.jpg)
 
 ## Pair a controller
 
