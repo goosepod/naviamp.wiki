@@ -1,6 +1,13 @@
 Open **Settings** from the main navigation. The tables in this guide follow the in-app category names so you can find a control even when its placement differs on a smaller screen.
 
-<img src="https://raw.githubusercontent.com/goosepod/naviamp/v2.11.3/readme-assets/screenshots/settings.png" alt="Naviamp Settings showing categories in a compact layout" width="340">
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/settings-wide.jpg" alt="Wide Settings window with Source, Experience, Playback, Downloads, Audio Cache, and other categories" width="850">
+
+<details>
+<summary>Narrow Settings window</summary>
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/settings-narrow.jpg" alt="Narrow Settings window with the same category list" width="410">
+
+</details>
 
 | Category | What you can change or inspect |
 | --- | --- |

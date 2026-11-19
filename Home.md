@@ -22,6 +22,6 @@ Connect Naviamp to your Navidrome library, find something to play, and make it a
 | Explore recommendations and request music through Aurral | [Aurral Companion](Aurral-Companion) |
 | Fix a connection, missing feature, or playback issue | [Troubleshooting](Troubleshooting) |
 
-The main walkthroughs use Naviamp 2.11.3. The Aurral Companion page describes an upcoming feature. Screenshots from the project gallery illustrate the layouts, and some controls have moved since they were taken.
+The main walkthroughs use Naviamp 2.11.3. The Aurral Companion page describes an upcoming feature. Home, Settings, and Aurral Companion show fresh macOS development-build captures from a demo library. Other walkthroughs use the project gallery.
 
 [Get Naviamp and read release notes](https://github.com/goosepod/naviamp/releases/latest)

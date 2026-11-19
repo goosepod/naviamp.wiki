@@ -5,10 +5,21 @@ Aurral adds artist discovery, samples, requests, and monitoring alongside your N
 
 ## Connect Aurral to your Navidrome account in Naviamp
 
-1. Open **Settings → Source → Connections** and edit your Navidrome connection.
-2. Turn on **Aurral companion**. Enter the base address of your Aurral server and your Aurral account’s local username and password. For example, an Aurral installation could use `https://discover.example.net` while Navidrome uses `https://music.example.net`.
-3. Save and connect. Go to **Home → Aurral**. If you hid the Home entry, check **Settings → Experience → Home Screen**.
+1. Open **Settings → Source → Connections** and select the edit pencil on your Navidrome connection.
+2. Scroll below the Navidrome credentials and turn on **Aurral companion**. Enter the base address of your Aurral server and your Aurral account’s local username and password. For example, an Aurral installation could use `https://discover.example.net` while Navidrome uses `https://music.example.net`.
+3. Select **Save** on an existing active connection. If you are setting up the primary connection at the same time, use the connection button shown in the form. Go to **Home → Aurral**. If you hid the Home entry, check **Settings → Experience → Home Screen**.
 4. To disconnect discovery later, edit the same Navidrome connection and turn off the companion.
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/aurral-companion-narrow.jpg" alt="Narrow Navidrome connection editor scrolled to Aurral companion, with its separate server URL, username, password, and Save button" width="420">
+
+The top fields belong to Navidrome. Enter the Aurral address and login in the lower set of fields. The address shown in the top fields is for the demo library.
+
+<details>
+<summary>Wide connection editor</summary>
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/aurral-companion-wide.jpg" alt="Wide Navidrome connection editor with the Navidrome provider selected and Aurral companion enabled farther down the form" width="850">
+
+</details>
 
 ## Use the Aurral screen
 

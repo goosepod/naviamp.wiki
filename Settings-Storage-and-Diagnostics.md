@@ -2,6 +2,8 @@
 
 **Path** · Settings → Downloads
 
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/settings-downloads.jpg" alt="Downloads settings with Saved Files, Downloaded Track Playback, Offline Mode, budget, and location" width="850">
+
 | Setting | What it changes |
 | --- | --- |
 | **Saved Files** | Requested format and bitrate of newly saved copies. If prompted, choose whether to replace existing downloads. |
@@ -9,7 +11,7 @@
 | **Allow downloads on mobile data** | Controls cellular downloads where supported. |
 | **Offline Mode** | Limits searches to downloaded tracks while enabled. |
 | **Download Storage Budget** | Sets the maximum space assigned to saved music. |
-| **Storage** | Selects where saved files live on hosts with configurable download locations. |
+| **Download location** | Selects where saved files live on hosts with configurable download locations. **Storage** shows current usage. |
 
 Use the [Downloads walkthrough](Downloads-and-Offline-Listening#save-music-for-a-trip) to verify a complete offline setup.
 
@@ -17,12 +19,14 @@ Use the [Downloads walkthrough](Downloads-and-Offline-Listening#save-music-for-a
 
 **Path** · Settings → Audio Cache
 
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/settings-audio-cache.jpg" alt="Audio Cache settings with prefetch, depth, budget, and cache location" width="850">
+
 | Setting | What it changes |
 | --- | --- |
 | **Enable audio prefetch** | Temporarily caches upcoming tracks to help smooth playback. |
 | **Prefetch Depth** | Sets how many tracks ahead Naviamp can cache. |
 | **Audio Cache Budget** | Limits the space available for prefetched audio. |
-| **Storage** | Selects the device location for cached audio where the host offers alternatives. |
+| **Cache location** | Selects where prefetched audio is stored when the host offers alternatives. **Storage** shows current usage. |
 
 Use Downloads for music you intend to keep offline. The prefetch cache can be replaced as the queue changes.
 

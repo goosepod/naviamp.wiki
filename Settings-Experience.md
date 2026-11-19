@@ -1,5 +1,7 @@
 **Path** · Settings → Experience
 
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/settings-experience.jpg" alt="Experience settings including Player, Lyrics, Radio, App Background, Text size, Albums, Home Screen, and Artist details" width="850">
+
 ## Player
 
 | Setting | What it changes |

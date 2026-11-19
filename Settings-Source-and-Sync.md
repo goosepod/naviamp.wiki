@@ -1,8 +1,17 @@
 **Path** · Settings → Source
 
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/settings-source.jpg" alt="Source settings with Connections and Settings Sync" width="850">
+
 ## Connections
 
 Open **Connections** to create, edit, activate, or remove a saved connection. Edit the active connection if your server address or credentials have changed. The saved-credential prompt tells you when leaving a password blank reuses it.
+
+<details>
+<summary>Saved Navidrome connection example</summary>
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/settings-connections.jpg" alt="Connections list with a current demo server, an edit pencil, Reconnect, and New connection" width="850">
+
+</details>
 
 | Control | What it changes |
 | --- | --- |

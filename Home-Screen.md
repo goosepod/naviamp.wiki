@@ -1,6 +1,15 @@
 Home brings your recent listening, saved favorites, library discoveries, and shortcuts into one place. Open a card to see the collection or media item. Where a section has a separate collection page, open its heading or browse action to see more.
 
-<img src="https://raw.githubusercontent.com/goosepod/naviamp/v2.11.3/docs/performance/linux-x11-alpha-2026-10-02/packaged-playing.png" alt="Naviamp Home beside the docked player, showing Favorite Artists, Mixes for You, and Mix Builders with a sample library" width="780">
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/home-wide.jpg" alt="Wide Naviamp Home window with Mixes for You, Mix Builders, Recently Added Music, and Stations" width="850">
+
+<details>
+<summary>Narrow Home window</summary>
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/home-narrow.jpg" alt="Narrow Naviamp Home window with Recently Added Music and Stations moved above Mix Builders" width="410">
+
+This example moves **Recently Added Music** and **Stations** to the top.
+
+</details>
 
 ## Recently played and saved
 
@@ -43,6 +52,17 @@ Sonic rows need server similarity support and enough relevant seed and result da
 2. Drag sections to reorder them, or use **Move up** and **Move down** where shown.
 3. Open a section to change **Visible** and, where supported, choose its Home layout and separate collection-page layout.
 4. Return to Home to see the result. A visible section can remain absent while its data is empty or its server feature is unavailable.
+
+<details>
+<summary>Home section settings in wide and narrow windows</summary>
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/home-section-order-wide.jpg" alt="Wide Home Screen settings with reorder handles and section details" width="850">
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/home-section-order-narrow.jpg" alt="Narrow Home Screen settings with Recently Added Music and Stations near the top" width="410">
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/home-section-layout-narrow.jpg" alt="Recently Added Music settings with Visible, List, Grid, Carousel, and dedicated page controls" width="410">
+
+</details>
 
 For a listening-first layout, move **Recently Played**, **Favorite Artists**, and **Mix Builders** to the top. For a library-first layout, try **Recently Added Music**, **Random Albums**, and **Genre Spotlight**.
 

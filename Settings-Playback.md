@@ -1,5 +1,7 @@
 **Path** · Settings → Playback
 
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/settings-playback.jpg" alt="Playback settings with Audio Output, Quality, Loudness Leveling, Fades, Equalizer, and Radio DJs" width="850">
+
 ## Audio Output
 
 | Setting | What it changes |
