@@ -1,17 +1,62 @@
 ## Browse on Android TV
 
-Open Naviamp and use the remote’s direction buttons to move focus. Press Select to open an item or activate its focused action. Back returns to the previous screen or closes the current overlay.
+Use the remote’s **Up**, **Down**, **Left**, and **Right** buttons to move focus. Look for the raised or highlighted control. On an album or artist card, the focused artwork grows slightly and gains a blue halo. Press **Select** to open the highlighted item. Press **Back** to close a menu or return to the previous screen.
 
-- **Home** opens the collections available to the signed-in account.
-- **Library** lets you choose a media category and open an artist, album, or track.
-- **Now Playing** offers transport controls and the queue. Open a focused control with Select.
-- **Settings** contains account, playback, display, and connection controls offered on TV. Check the account or connection screen before browsing if several accounts are saved.
+1. On **Home**, press **Down** to enter the music rows. Use **Left** and **Right** to move within a row and **Up** or **Down** to move between rows.
+2. To browse by type, return to the navigation bar and choose **Library**. Choose a category such as **Artists**, **Albums**, or **Songs**, then press **Down** to enter the results. Select an album to see its tracks and start playback.
+3. Once music is playing, open **Now Playing** from the navigation bar. Press a direction if the controls have faded, then move to the transport control or queue you want.
+4. Open the gear icon for **Settings**. **Sources** manages accounts, and **Home** lets you hide or reorder TV rows.
+
+On Home, the blue ring around **June Meridian** shows which artist is in focus after pressing **Down**, then **Right**.
+
+![Android TV Home with the June Meridian artist card highlighted by the remote](https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/tv-home-focus.jpg)
+
+In **Library → Artists**, the focus ring is on **Hollow Atlas**. Press **Select** here to open that artist.
+
+![Android TV Library Artists view with the Hollow Atlas portrait outlined in blue](https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/tv-library-focus.jpg)
 
 ## Pair a controller
 
-1. Put both devices on the same reachable local network. Open Naviamp on the Android TV target and start **Naviamp Connect** pairing from its settings.
-2. On the phone, tablet, or desktop build that offers it, open **Settings → Controllers** and discover the TV.
-3. Select the intended TV, follow the pairing-code or approval prompts, and verify the device name on both screens. Approve only the request you started.
-4. Choose the paired TV as a playback destination and test play and pause. To return to local listening, choose the local destination again.
+### Start pairing on the TV
 
-**Device setup** is a separate option for sending a supported saved music connection to the TV during setup. Review and accept the connection on the target device. If discovery fails, check pairing mode, network isolation between devices, and local-network permissions on the controller.
+On Android TV, open **Settings → Controllers → Pair a controller**. Leave this page open so you can read the six-digit code. Showing the code lets the device that enters it pair with your TV. Share it only with the controller you want to use.
+
+![Android TV Controllers settings showing a six-digit code after choosing Pair a controller](https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/tv-settings-pair.jpg)
+
+On a TV that has just opened Naviamp for the first time, choose **Show pairing code** under **Set up from a phone or computer**. The screenshots use a demo TV and expired pairing codes.
+
+![Naviamp first-run setup on Android TV with a six-digit pairing code and the Stop pairing button in focus](https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/tv-first-run-pair.jpg)
+
+### Find the TV on the controller
+
+On a phone, tablet, or desktop build with **Controllers**, open **Settings → Controllers → Find Naviamp devices**. Choose **Pair with** followed by your TV’s name. Enter the six-digit code from the TV and choose **Pair securely**.
+
+![Wide desktop Controllers window with Find Naviamp devices and Manual address](https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/controller-discovery-wide.jpg)
+
+<details>
+<summary>Controllers in a narrow window</summary>
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/controller-discovery-narrow.jpg" alt="Narrow desktop Controllers window with the Find Naviamp devices button and Manual address field" width="410">
+
+</details>
+
+<details>
+<summary>Enter the TV code in a narrow window</summary>
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/controller-tv-code.jpg" alt="Narrow Controllers window with a selected Android TV, a completed Pairing code field, and the Pair securely button" width="410">
+
+</details>
+
+### Check the connection
+
+When pairing succeeds, **Controllers** shows **Connected to** and **Controlling** followed by the TV’s name. If your TV displays an **Approve** request, use **Select** on that row after checking the controller’s name. Use **Reject request** if you do not recognize it.
+
+<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/controller-tv-connected.jpg" alt="Narrow desktop Controllers window confirming the connection to the Android TV" width="410">
+
+Select the TV as a playback destination when you want Naviamp to play there. Choose **Stop controlling** to disconnect while playback continues on the TV.
+
+### If discovery fails
+
+Check that the TV is still in pairing mode and the two devices can reach each other on the local network. Check local-network permissions where available. If the code expires, start pairing again on the TV. Where **Manual address** is available, enter the TV’s reachable address and the **Manual connection port** shown in the TV’s pairing row. Choose **Pair at address**, then enter the TV’s code in **Pairing code** and choose **Pair securely**.
+
+**Set up [TV name] with this connection** sends a supported saved music connection to the TV. If the TV asks you to confirm the source setup, review the request there.
