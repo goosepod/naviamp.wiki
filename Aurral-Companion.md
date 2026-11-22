@@ -1,5 +1,5 @@
 > [!NOTE]
-> Aurral Companion is an upcoming feature. Use this walkthrough on builds that offer **Aurral companion** in connection settings. Check the [latest release notes](https://github.com/goosepod/naviamp/releases/latest) for public availability.
+> Aurral Companion is available in Naviamp 2.12.0 and later. Naviamp 2.12.0 and later require Aurral 3.x; Aurral 2.x servers are no longer supported. A standalone Aurral connection remains available from **New connection**.
 
 Aurral adds artist discovery, samples, requests, and monitoring alongside your Navidrome account. Navidrome continues to provide the library, playlists, downloads, and full-track playback. Access to Aurral features depends on its configuration and your permissions.
 

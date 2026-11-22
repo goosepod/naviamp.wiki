@@ -26,7 +26,7 @@ This example moves **Recently Added Music** and **Stations** to the top.
 
 | Section | What you’ll find |
 | --- | --- |
-| **Mixes for You** | Ready-to-play mixes drawn from your library and listening signals where available. |
+| **Mixes for You** | Ready-to-play mixes drawn from your library and listening signals where available. Selecting one starts a radio station seeded from the mix. |
 | **NaviBeat Mixes** | Mix playlists recognized as NaviBeat playlists on the active server. This row needs those playlists to exist. |
 | **Mix Builders** | Shortcuts for choosing your own seeds. Start with Artist, Album, or Genre Mix, or select Sonic Mix or Sonic Path when available. |
 | **More Like Recent Plays** | Sonic recommendations seeded by recent listening. |
@@ -66,4 +66,4 @@ Sonic rows need server similarity support and enough relevant seed and result da
 
 For a listening-first layout, move **Recently Played**, **Favorite Artists**, and **Mix Builders** to the top. For a library-first layout, try **Recently Added Music**, **Random Albums**, and **Genre Spotlight**.
 
-On builds with the optional companion, an **Aurral** entry opens recommendations and requests. [Aurral Companion](Aurral-Companion)
+When an Aurral companion is attached (Naviamp 2.12.0 or later), an **Aurral** entry opens recommendations and requests. [Aurral Companion](Aurral-Companion)
