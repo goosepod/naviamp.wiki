@@ -36,11 +36,14 @@ Use Downloads for music you intend to keep offline. The prefetch cache can be re
 
 | Tool | When to use it |
 | --- | --- |
-| **Debug logging** | Enable when asked to collect more information about a repeatable problem. Disable it again after capturing the failure. |
+| **Debug logging** | Records more detail for troubleshooting a repeatable problem (Naviamp 2.12.2 and later keep warnings and errors even when it is off). Turn it on before reproducing the problem, then share the report. |
+| **Debug log** | Naviamp 2.12.2 and later: shows the last unexpected close. **Preview report** shows exactly what would be sent; **Copy**, **Share** (Android and iOS) or **Save** (desktop) send it; **Clear log** deletes the report and the log from this device. Reports never include server addresses, usernames, passwords, or other credentials, but they do include music titles. |
 | **Stats for Nerds** | Inspect runtime, connection, or playback details where the diagnostics panel is available. |
 | **Refresh library** | Ask the app to update its library view after a change on the server. |
 | **Clear Cache** | Remove temporary images, provider responses, prefetched audio, waveforms, and lyrics. |
 | **Clear Library Index** | Remove the local browse index for the active server. Re-sync the library to rebuild it. |
 | **Reset Database** | Removes local saved servers, downloads, caches, library data, playback history, and settings stored in the app database. Export the settings you need and plan to reconnect and download again before using it. |
+
+If Naviamp closes unexpectedly, version 2.12.2 and later show **Naviamp closed unexpectedly.** the next time it opens. Choose **View report** to review the crash report and share it with a [GitHub issue](https://github.com/goosepod/naviamp/issues/new/choose). Nothing is sent automatically.
 
 For a bug report, start with the app version from **About**, your platform, server version, and steps to reproduce. [Troubleshooting](Troubleshooting#report-a-problem)
