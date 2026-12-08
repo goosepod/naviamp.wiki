@@ -10,7 +10,7 @@
 | **Downloaded Track Playback** | **Prefer downloads** plays the saved file first. **Prefer server** streams first and falls back to a saved copy if streaming fails. |
 | **Allow downloads on mobile data** | Controls cellular downloads where supported. |
 | **Offline Mode** | Limits searches to downloaded tracks while enabled. |
-| **Download Storage Budget** | Sets the maximum space assigned to saved music. |
+| **Download Storage Budget** | Sets the maximum space assigned to saved music. A download that will not fit offers **Download what fits**, **Free up space**, **Change limit**, or **Cancel**. |
 | **Download location** | Selects where saved files live on hosts with configurable download locations. **Storage** shows current usage. |
 
 Use the [Downloads walkthrough](Downloads-and-Offline-Listening#save-music-for-a-trip) to verify a complete offline setup.
@@ -24,7 +24,7 @@ Use the [Downloads walkthrough](Downloads-and-Offline-Listening#save-music-for-a
 | Setting | What it changes |
 | --- | --- |
 | **Enable audio prefetch** | Temporarily caches upcoming tracks to help smooth playback. |
-| **Prefetch Depth** | Sets how many tracks ahead Naviamp can cache. |
+| **Prefetch on Wi-Fi/Ethernet** and **Prefetch on mobile data** | Set how many tracks ahead Naviamp caches on each kind of network. Mobile data also covers other metered networks and unknown network types; Android and iPhone follow the system's metered or Low Data Mode state. Your earlier single depth carries over to both. |
 | **Audio Cache Budget** | Limits the space available for prefetched audio. |
 | **Cache location** | Selects where prefetched audio is stored when the host offers alternatives. **Storage** shows current usage. |
 

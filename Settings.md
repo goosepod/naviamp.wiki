@@ -12,12 +12,12 @@ Open **Settings** from the main navigation. The tables in this guide follow the 
 | Category | What you can change or inspect |
 | --- | --- |
 | **Source** | [Saved connections, libraries, certificates, and Settings Sync](Settings-Source-and-Sync) |
-| **Language** | Use **System default** or pick an app language. Incomplete translations fall back to English. The language choice participates in supported settings sync and export. |
-| **Experience** | [Player behavior, lyrics, radio, layout, artwork, text, gestures, shortcuts, and updates](Settings-Experience) |
+| **Language** | Use **System default** or pick an app language. The whole interface, including Android Auto and the media notification, follows this choice; incomplete translations fall back to English. The language choice participates in supported settings sync and export. |
+| **Experience** | [Player behavior, lyrics, radio, layout, artwork, font and text size, gestures, shortcuts, and updates](Settings-Experience) |
 | **Playback** | [Audio output, streaming quality, Replay Gain, transitions, equalizer, and Radio DJs](Settings-Playback) |
 | **Downloads** | [Quality, file preference, offline search, mobile data, space, and local storage](Settings-Storage-and-Diagnostics#downloads) |
-| **Audio Cache** | [Audio prefetch, depth, budget, and cache storage](Settings-Storage-and-Diagnostics#audio-cache) |
-| **Controllers** | [Pair and manage compatible Naviamp devices on your local network](Android-TV-and-Controllers#pair-a-controller) |
+| **Audio Cache** | [Audio prefetch, Wi-Fi and mobile-data depths, budget, and cache storage](Settings-Storage-and-Diagnostics#audio-cache) |
+| **Devices** | [Connect and control your Naviamp devices with a code or QR code (beta)](Android-TV-and-Controllers#connect-your-devices) |
 | **Debugging** | [Inspect diagnostics and manage local data](Settings-Storage-and-Diagnostics#debugging) |
 | **About** | Check the installed version, third-party components and licenses, acknowledgments, and the in-app **Changelog**. Start here when checking whether a release feature applies to your build. |
 

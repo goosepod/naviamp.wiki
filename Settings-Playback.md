@@ -29,6 +29,7 @@ Try keeping **Maximum** on Wi-Fi and choosing a lower bitrate for cellular strea
 
 - **Gapless** aims to keep transitions continuous, which helps with live albums and tracks that flow into one another.
 - **Crossfade** overlaps consecutive tracks for the selected time. Turn it off for an uninterrupted album sequence or when using **Strict** sample-rate matching.
+- **Album playback defaults** sit between your global settings and individual albums. Set them once, for example gapless and album Replay Gain, and every album without its own override follows them.
 - **Playback Profile** overrides for an album or playlist are available from the item’s actions when offered. Use them to give one continuous album different transition or loudness behavior from the rest of your music.
 
 ## Equalizer
@@ -38,3 +39,7 @@ Enable the equalizer to shape supported local playback with a 10-band curve. Sta
 ## Radio DJs
 
 Create a named DJ, select or edit it, and adjust the tuning options available for your radio method. **Familiarity** adjusts how much familiar music is favored. **Artist Spread** controls variety across artists. **Stay in decade** favors the seed era. **Artist Runs** and its run-length controls change how artists are grouped during playback. For example, make a familiar single-artist preset and a separate mixed-artist preset. [Mixes and discovery](Mixes-and-Discovery#tune-generated-radio)
+
+## Sleep timer fade-out
+
+**Sleep timer fade-out** lowers the volume gradually over 1, 3, 5, or 10 minutes before a timed sleep timer pauses playback, without changing your volume setting. Turn it off to stop playback as soon as the timer ends.

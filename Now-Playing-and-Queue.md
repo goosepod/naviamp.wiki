@@ -1,4 +1,4 @@
-Open the current track from the playback bar or mini-player. In a wide window, use **Queue** to open the queue beside the player. In a narrow window, open the player and scroll below the controls to see the queue.
+Open the current track from the playback bar or mini-player. On Android and iPhone, you can also swipe the mini player up to open Now Playing, and swipe Now Playing down to minimize it. In a wide window, use **Queue** to open the queue beside the player. In a narrow window, open the player and scroll below the controls to see the queue.
 
 <img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/desktop-demo/now-playing-queue-wide.jpg" alt="Wide Now Playing window with album artwork, transport controls, and the Up Next queue beside the player" width="850">
 
@@ -21,7 +21,7 @@ On Android TV, see [Now Playing and the queue on Android TV](Android-TV-and-Cont
 
 ## Visualizer and playback destinations
 
-On desktop, open **Toggle visualizer** where available to switch to a reactive presentation. Use the visualizer controls to select a style and return to the album view. To play somewhere else, open the destination picker and choose an available Cast receiver or compatible paired Naviamp target. The available choices depend on the build and network. Select local playback to bring the controls back to this device.
+On desktop, open **Toggle visualizer** where available to switch to a reactive presentation. Use the visualizer controls to select a style and return to the album view. To play somewhere else, open **Play on** and choose a Cast receiver or one of [your Naviamp devices](Android-TV-and-Controllers#connect-your-devices). Choose **Continue on** followed by a device name to move the queue and position there. The available choices depend on the build and network. Select this device to bring playback back.
 
 ## Back To, Up Next, and Related
 
@@ -30,6 +30,12 @@ On desktop, open **Toggle visualizer** where available to switch to a reactive p
 - **Related** surfaces tracks connected to the current song when the server provides compatible similarity data.
 
 Choose **Play Next** to insert a track after the current one. Use **Add to Queue** to add it after the existing upcoming tracks. Settings can change what happens if you select a song already farther down **Up Next**.
+
+After you remove a track, clear or replace the queue, or start Radio, choose **Undo** in the notice to restore the queue, including its order and Play Next items.
+
+To start something unexpected, choose **Play something new** from **Home → Stations** or the Now Playing menu. It plays a random track you have never played and starts Radio from it; offline, it picks from your downloads.
+
+When you set a sleep timer, **Sleep timer fade-out** in [Playback settings](Settings-Playback) can lower the volume gradually over the last minutes instead of stopping abruptly.
 
 To keep a queue you’ve assembled, use its save-to-playlist action and name it. You can reopen it from [Playlists](Playlists-and-Smart-Playlists).
 

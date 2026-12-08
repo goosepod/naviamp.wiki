@@ -53,7 +53,7 @@ For example, prefer **Word-Synced** in Download Timing while using **Line-Synced
 | Setting | What it changes |
 | --- | --- |
 | **App Background** | Choose a background treatment such as **Aurora**, blurred album artwork, or a single color. Available controls include Aurora tone, color steps and angle, blur radius, and custom color. |
-| **Text size** | Set general app text separately from the Now Playing, mini-player, queue, and lyrics text. |
+| **Font** | Choose Nunito Sans, Inter, or the system font; on desktop, you can also search and pick any installed font. Set **General interface** text and **Now Playing, mini player, queue, and lyrics** text from 80% to 150%, with a live preview. |
 | **Albums** | Choose a list or grid for album collections and the album sort order. Group releases by type where supported. The library’s Albums tab can use its own sort. |
 | **Square album artwork** | Use right-angle corners on album and track covers. Artist portraits remain circular. |
 | **Show album information** | Show available provider notes and artwork on album pages. |

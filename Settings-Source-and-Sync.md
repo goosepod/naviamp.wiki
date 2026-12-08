@@ -43,4 +43,8 @@ See [Getting started](Getting-Started#connect-to-navidrome) for a complete conne
 3. Turn on **Auto-sync changes** if you want subsequent changes synced automatically where supported. Use **Export local settings** when you want an explicit export.
 4. On another device, choose the same folder or use the available import action for an existing settings file. Confirm the resulting settings and supply connection credentials again if prompted.
 
+Sync, export, and import include font, text size, prefetch depths, sleep timer fade-out, and album playback defaults. Update every device before syncing; older exports keep this device's prefetch depths and use the defaults for the rest.
+
 Portable settings include supported preferences, and may include connection metadata. Keep the file private. Re-enter passwords, secret headers, and certificate credentials on a device that needs them. Downloads, cache files, and actual device storage paths are managed per device. Check [Downloads and offline listening](Downloads-and-Offline-Listening) before switching devices or reinstalling.
+
+To copy accounts and settings to another of your devices without a sync folder, use [Naviamp Connect](Android-TV-and-Controllers#connect-your-devices) and choose **Sign it in with my accounts and settings**.

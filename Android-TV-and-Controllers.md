@@ -5,7 +5,7 @@ Use the remote’s **Up**, **Down**, **Left**, and **Right** buttons to move foc
 1. On **Home**, press **Down** to enter the music rows. Use **Left** and **Right** to move within a row and **Up** or **Down** to move between rows.
 2. To browse by type, return to the navigation bar and choose **Library**. Choose a category such as **Artists**, **Albums**, or **Songs**, then press **Down** to enter the results. Select an album to see its tracks and start playback.
 3. Once music is playing, use the navigation bar to [open Now Playing and the queue](#now-playing-and-the-queue-on-android-tv).
-4. Open the gear icon for **Settings**. **Sources** manages accounts, and **Home** lets you hide or reorder TV rows.
+4. Open the gear icon for **Settings**. **Sources** manages accounts, **Home** lets you hide or reorder TV rows, and **Devices** [connects your other devices](#connect-your-devices).
 
 On Home, the blue ring around **June Meridian** shows which artist is in focus after pressing **Down**, then **Right**.
 
@@ -33,48 +33,30 @@ The queue opens beside the player. Use **Up** or **Down** to highlight a track a
 
 ![Android TV Now Playing with the queue open and an upcoming track highlighted](https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/tv-now-playing-queue.jpg)
 
-## Pair a controller
+## Connect your devices
 
-### Start pairing on the TV
+Naviamp Connect (beta) links Naviamp on Android, Android TV, and desktop so you can play on, or continue on, another of your devices. Update every device to Naviamp 2.13 or later; earlier versions use a different pairing flow and cannot connect. Connect is not included on iPhone, iPad, or Apple TV.
 
-On Android TV, open **Settings → Controllers → Pair a controller**. Leave this page open so you can read the six-digit code. Showing the code lets the device that enters it pair with your TV. Share it only with the controller you want to use.
+### Show a code on the device you want to add
 
-![Android TV Controllers settings showing a six-digit code after choosing Pair a controller](https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/tv-settings-pair.jpg)
+On the TV or other device you want to add, open **Settings → Devices → Let another device connect**. Naviamp shows a six-digit code and a QR code, and makes a new code from time to time. Showing the code is what allows a connection, so share it only with your own devices. There is no separate approval prompt.
 
-On a TV that has just opened Naviamp for the first time, choose **Show pairing code** under **Set up from a phone or computer**. The screenshots use a demo TV and expired pairing codes.
+### Enter the code on your other device
 
-![Naviamp first-run setup on Android TV with a six-digit pairing code and the Stop pairing button in focus](https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/tv-first-run-pair.jpg)
+On the device you already use, open **Settings → Devices → Connect a device**. Choose the device under **Nearby** and type the code in **Code**. On Android you can choose **Scan QR code** and point the camera at the QR code instead. The camera is used only while you scan.
 
-### Find the TV on the controller
+### Sign the device in
 
-On a phone, tablet, or desktop build with **Controllers**, open **Settings → Controllers → Find Naviamp devices**. Choose **Pair with** followed by your TV’s name. Enter the six-digit code from the TV and choose **Pair securely**.
+When the devices connect, Naviamp shows that the device is connected. Choose **Sign it in with my accounts and settings** to send your saved accounts, including passwords, API keys and Aurral companions, to the other device. Turn on **Include my settings** to send your settings too. This works in either direction, and the accounts travel directly between your devices over the encrypted local connection. Choose **Play on** followed by the device's name to start playback there, or **Done**.
 
-![Wide desktop Controllers window with Find Naviamp devices and Manual address](https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/controller-discovery-wide.jpg)
+### Use your devices
 
-<details>
-<summary>Controllers in a narrow window</summary>
+**Settings → Devices → Your devices** lists the devices you have connected, with whether each is **Available**, **Playing**, **Paused**, or **Offline**. You can rename a device on this device, or choose **Forget**; forgetting removes the device on both sides when both can be reached.
 
-<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/controller-discovery-narrow.jpg" alt="Narrow desktop Controllers window with the Find Naviamp devices button and Manual address field" width="410">
+In Now Playing, the **Play on** picker lists your devices next to Cast receivers. Choose a device to play there, or choose **Continue on** followed by its name to move the queue and position to it. Select this device again to bring playback back.
 
-</details>
+### If a device does not appear
 
-<details>
-<summary>Enter the TV code in a narrow window</summary>
+Check that both devices run Naviamp 2.13 or later, are on the same network, and can reach each other. Allow local network access where the system asks for it. Connect uses TCP port 42430 by default, so allow it through firewalls. If the code expired, use the new code shown on the other device.
 
-<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/controller-tv-code.jpg" alt="Narrow Controllers window with a selected Android TV, a completed Pairing code field, and the Pair securely button" width="410">
-
-</details>
-
-### Check the connection
-
-When pairing succeeds, **Controllers** shows **Connected to** and **Controlling** followed by the TV’s name. If your TV displays an **Approve** request, use **Select** on that row after checking the controller’s name. Use **Reject request** if you do not recognize it.
-
-<img src="https://raw.githubusercontent.com/wiki/goosepod/naviamp/images/android-tv/controller-tv-connected.jpg" alt="Narrow desktop Controllers window confirming the connection to the Android TV" width="410">
-
-Select the TV as a playback destination when you want Naviamp to play there. Choose **Stop controlling** to disconnect while playback continues on the TV.
-
-### If discovery fails
-
-Check that the TV is still in pairing mode and the two devices can reach each other on the local network. Check local-network permissions where available. If the code expires, start pairing again on the TV. Where **Manual address** is available, enter the TV’s reachable address and the **Manual connection port** shown in the TV’s pairing row. Choose **Pair at address**, then enter the TV’s code in **Pairing code** and choose **Pair securely**.
-
-**Set up [TV name] with this connection** sends a supported saved music connection to the TV. If the TV asks you to confirm the source setup, review the request there.
+To connect by address, for example over Tailscale, choose **Can't connect?** on the device showing the code to see its address and port. On your other device, choose **Can't find it?**, enter them in **Address and port**, and choose **Connect at an address**. A device reached only by address shows no live status, and **Forget** on it is local only. See [Connect over Tailscale or another private network](https://github.com/goosepod/naviamp/blob/main/docs/connect-manual-tailnet.md).

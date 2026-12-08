@@ -22,7 +22,9 @@ You can also save the current queue from [Now Playing](Now-Playing-and-Queue) or
 
 1. In **Playlists**, open the creation menu and choose the smart-playlist option when available.
 2. Give it a name and add a rule. For example, make **Jazz Favorites** with a genre rule of Jazz and a rating threshold of four stars.
-3. Group rules to require all or any of them. Add a sort order, such as highest rating first, and an optional result limit.
+3. Rule and sort fields are searchable and grouped, and values use star ratings, choices, units, and date presets. Group rules to require all or any of them. Add a sort order, such as highest rating first, and an optional result limit.
 4. Preview supported rules against the synced library, adjust the rules if needed, and save. You can also import a Navidrome smart-playlist JSON definition where offered.
+
+To start from an existing smart playlist, use its menu to duplicate it with its rules, sort, limit, and refresh settings. The editor asks before discarding unsaved changes.
 
 Smart-playlist authoring uses Navidrome’s native API. If only the regular playlist option appears, check the connection type and server permissions. A local preview reflects the library data Naviamp has synced.
