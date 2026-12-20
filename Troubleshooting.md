@@ -24,6 +24,18 @@
 | Lyrics or live metadata are missing | The provider or stream may supply limited data. Check the lyrics source order or station Stream Details. |
 | Tracks don’t overlap | Check **Crossfade** and whether **Strict** sample-rate matching is enabled. |
 
+## Naviamp is missing from Android Auto
+
+Android Auto can hide Naviamp if you installed it from F-Droid, a GitHub release or another APK download. If you installed it from Google Play, skip to step 4.
+
+While parked, use your phone to open Android Auto’s own settings. You can leave the phone’s system-wide developer options unchanged.
+
+1. Search **Settings** for **Android Auto** and open it.
+2. Scroll down and tap **Version** to expand it. Tap **Version and permission info** 10 times, then tap **OK**.
+3. Tap **⋮** at the top right, open **Developer settings** and enable **Unknown sources**. This [Android Auto setting](https://developer.android.com/training/cars/testing#unknown-sources) also allows other compatible apps from outside trusted stores. You can’t limit it to F-Droid or Naviamp.
+4. In Android Auto settings, open **Customize launcher** and check **Naviamp**. If it’s missing, [open Naviamp once on your phone](https://support.google.com/androidauto/answer/10007685) and check again.
+5. Disconnect and reconnect your phone. With playback stopped, open the full Android Auto app launcher in the car and look for the **Naviamp** icon. The dashboard’s playback controls can appear separately.
+
 ## Report a problem
 
 Include the Naviamp version from **Settings → About**, OS and device, Navidrome version, the exact screen and action, and what you expected. Mention whether the same file, stream, or action works in Navidrome’s web interface. Remove passwords, tokens, private addresses, and certificate details from logs or screenshots before sharing. [Naviamp Issues](https://github.com/goosepod/naviamp/issues)

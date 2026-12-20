@@ -23,4 +23,5 @@
   - [Playback](Settings-Playback)
   - [Storage and diagnostics](Settings-Storage-and-Diagnostics)
 - [Android TV and controllers](Android-TV-and-Controllers)
+- [Android Auto setup](Troubleshooting#naviamp-is-missing-from-android-auto)
 - [Troubleshooting](Troubleshooting)

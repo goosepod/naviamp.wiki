@@ -2,6 +2,8 @@
 
 Install Naviamp using the channel for your device. Use the Navidrome address that already works in a browser on the same network or VPN, plus a Navidrome account with access to your music. Check the project’s install instructions for the current store, beta, and standalone options. [Downloads and platform instructions](https://github.com/goosepod/naviamp#get-naviamp)
 
+Using F-Droid or a direct APK in the car? See [how to show Naviamp in Android Auto](Troubleshooting#naviamp-is-missing-from-android-auto).
+
 ## Connect to Navidrome
 
 1. Open Naviamp. On an existing installation, open **Settings → Source → Connections → New connection**.
