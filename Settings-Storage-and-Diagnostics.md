@@ -24,7 +24,7 @@ Use the [Downloads walkthrough](Downloads-and-Offline-Listening#save-music-for-a
 | Setting | What it changes |
 | --- | --- |
 | **Enable audio prefetch** | Temporarily caches upcoming tracks to help smooth playback. |
-| **Prefetch on Wi-Fi/Ethernet** and **Prefetch on mobile data** | Set how many tracks ahead Naviamp caches on each kind of network. Mobile data also covers other metered networks and unknown network types; Android and iPhone follow the system's metered or Low Data Mode state. Your earlier single depth carries over to both. |
+| **Prefetch on Wi-Fi/Ethernet** and **Prefetch on mobile data** | Set how many tracks ahead Naviamp caches on each kind of network. The defaults are 2 on Wi-Fi or Ethernet and 1 on mobile data. Mobile data also covers other metered networks and unknown network types; Android and iPhone follow the system's metered or Low Data Mode state. Your earlier single depth carries over to both. |
 | **Audio Cache Budget** | Limits the space available for prefetched audio. |
 | **Cache location** | Selects where prefetched audio is stored when the host offers alternatives. **Storage** shows current usage. |
 

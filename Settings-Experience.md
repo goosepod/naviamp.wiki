@@ -11,6 +11,7 @@
 | **Remove played tracks from Back To** | Keeps fewer completed tracks in the current queue history. |
 | **Waveforms** | Enable visual waveform generation and choose **Waveform Detail**, which sets how finely the waveform is drawn. |
 | **Album year** | Choose the original release year when known or the year of the current edition. |
+| **Resume when audio output reconnects** | Android only. Playback always pauses when a Bluetooth speaker, car or headset disconnects. Turn this on to continue when a supported external audio device connects within 30 minutes. |
 
 ### Now Playing display
 
@@ -57,7 +58,7 @@ For example, prefer **Word-Synced** in Download Timing while using **Line-Synced
 | **Albums** | Choose a list or grid for album collections and the album sort order. Group releases by type where supported. The library’s Albums tab can use its own sort. |
 | **Square album artwork** | Use right-angle corners on album and track covers. Artist portraits remain circular. |
 | **Show album information** | Show available provider notes and artwork on album pages. |
-| **Artist details** | Toggle biographies and artwork, top tracks, and playlists you created containing that artist. Set **Maximum Top Tracks**, **Playlist layout**, and **Appears on album layout**. |
+| **Artist details** | Toggle biographies and artwork, top tracks, and playlists you created containing that artist. Set **Maximum Top Tracks**, **Playlist layout**, and **Appears on album layout**. **Artist page style** switches between **Standard** and **Immersive**, which shows a large artist image at the top of artist pages. With Immersive, **Show artist logos** replaces the name with the artist's logo when one is available. Images come from your server when it has them and otherwise from [fanart.tv](https://fanart.tv); an optional **fanart.tv personal API key** brings newly added artwork sooner. |
 | **Home Screen** | Reorder sections, change visibility, and set eligible Home layouts to list, grid, or carousel. Separate collection pages can offer list or grid. [Home sections and example layouts](Home-Screen#arrange-home) |
 | **Swipe Actions** | Choose left and right actions separately for Library, Queue, Related, Playlist editing, and Downloads where supported. For example, configure one Library swipe to queue a track and leave the other disabled. |
 | **Keyboard Shortcuts** | View and configure available global desktop shortcuts. A shortcut can be unavailable when another app or the OS reserves it. |
@@ -67,4 +68,4 @@ For example, prefer **Word-Synced** in Download Timing while using **Line-Synced
 
 - **Start playing on launch** resumes playback after the previous queue and position are restored.
 - **Keep screen awake** requests that supported devices keep the display active while using Naviamp.
-- **Updates** controls update checking and the release channel where supported by the installed distribution.
+- **Update Notifications** controls update checking and the release channel where supported by the installed distribution. A notice appears at most three times for each release and sends you to the store or package manager you installed Naviamp from.
